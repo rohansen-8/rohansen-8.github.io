@@ -5,6 +5,7 @@ permalink: /talks/
 ---
 
 ## Conferences and Talks
+- [**FinEML (Financial Econometrics Meets Machine Learning) Conference**](https://www.eur.nl/en/ese/events/fineml-2026-11-05), University of Geneva, Switzerland; Nov 2026. [slides]({{ '/assets/slides/FinEML2026_1.pdf' | relative_url }}) [slides]({{ '/assets/slides/FinEML2026_2.pdf' | relative_url }})
 
 - [**3rd IAS-SBM Joint Workshop on Financial Econometrics in the Big Data Era**](http://ias.ust.hk/events/202608fbe/home.php), Hong Kong University of Science and Technology, Hong Kong; Aug 2026. [slides]({{ '/assets/slides/HKUST2026.pdf' | relative_url }})
 

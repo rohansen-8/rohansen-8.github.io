@@ -8,9 +8,11 @@ permalink: /research/
 
 ### Working papers
 
-- E. Luzzi, P. Schneider, R. Sen, [*Learning the stochastic discount factor via nonparametric option portfolios*](https://dx.doi.org/10.2139/ssrn.5634612), Oct 2025.
+- E. Luzzi, P. Schneider, R. Sen, *Optimal Variance Swaps*.
 
-- R. Sen, [*Kernel-based nonparametric tests for shape constraints*](https://arxiv.org/html/2510.16745v2), Oct 2025.
+- R. Sen, [*Kernel-based nonparametric tests for shape constraints*](https://arxiv.org/abs/2510.16745v4), submitted for review.
+
+- E. Luzzi, P. Schneider, R. Sen, [*Tradable Recovery*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634612), submitted for review.
 
 ### Publications
 
